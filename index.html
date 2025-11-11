@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Respiratory Alert - Cuida tu Respiración</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🫁</div>
+            <h1>Respiratory Alert</h1>
+            <p class="tagline">Tu asistente personal para evaluar tu salud respiratoria</p>
+        </header>
+
+        <section class="intro-section">
+            <h2>¿Qué es Respiratory Alert?</h2>
+            <p class="intro-text">
+                Respiratory Alert es una aplicación móvil diseñada para ayudarte a evaluar tu salud respiratoria 
+                mediante un cuestionario de autoevaluación rápido y sencillo. En cuestión de minutos, 
+                podrás obtener información sobre tu estado respiratorio actual.
+            </p>
+
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">📋</div>
+                    <h3>Evaluación Rápida</h3>
+                    <p>Responde 5 preguntas clave sobre tu respiración</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🔍</div>
+                    <h3>Análisis Inmediato</h3>
+                    <p>Obtén resultados instantáneos sobre tu estado respiratorio</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💡</div>
+                    <h3>Recomendaciones</h3>
+                    <p>Recibe orientación sobre qué hacer según tus síntomas</p>
+                </div>
+            </div>
+
+            <div class="questions-preview">
+                <h3>Preguntas de evaluación:</h3>
+                <ul>
+                    <li>¿Siente que le falta el aire en este momento?</li>
+                    <li>¿Siente que respira más rápido o con más esfuerzo de lo normal?</li>
+                    <li>¿Siente que al respirar produce sonidos como silbidos o ronquidos?</li>
+                    <li>¿Ha tenido episodios de tos persistente?</li>
+                    <li>¿Los labios o dedos se encuentran de color morado?</li>
+                </ul>
+            </div>
+
+            <div class="benefits">
+                <h3>¿Por qué descargar Respiratory Alert?</h3>
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <p><strong>Prevención:</strong> Identifica tempranamente posibles problemas respiratorios</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <p><strong>Fácil de usar:</strong> Interfaz intuitiva y amigable para todas las edades</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <p><strong>Información clara:</strong> Conoce tus síntomas y cuándo buscar ayuda médica</p>
+                </div>
+                <div class="benefit-item">
+                    <span class="check">✓</span>
+                    <p><strong>Gratuita:</strong> Sin costos ocultos ni suscripciones</p>
+                </div>
+            </div>
+
+            <button class="cta-button" onclick="showDownloadOptions()">
+                Descargar Ahora
+            </button>
+        </section>
+
+        <section class="download-section" id="downloadSection" style="display: none;">
+            <h2>Elige tu plataforma</h2>
+            <p class="download-subtitle">Descarga Respiratory Alert en tu dispositivo</p>
+            
+            <div class="download-options">
+                <div class="download-card">
+                    <div class="platform-icon">🤖</div>
+                    <h3>Android</h3>
+                    <p>Compatible con Android 5.0 o superior</p>
+                    <a href="#" class="download-button android" onclick="downloadApp('android')">
+                        <span>Descargar para Android</span>
+                        <small>Archivo APK</small>
+                    </a>
+                </div>
+
+                <div class="download-card">
+                    <div class="platform-icon">🍎</div>
+                    <h3>iOS</h3>
+                    <p>Compatible con iOS 12.0 o superior</p>
+                    <a href="#" class="download-button ios" onclick="downloadApp('ios')">
+                        <span>Descargar para iOS</span>
+                        <small>Archivo IPA</small>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>⚠️ <strong>Aviso importante:</strong> Respiratory Alert es una herramienta de autoevaluación y no sustituye 
+            la consulta médica profesional. Si presentas síntomas graves, acude inmediatamente a un centro de salud.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
